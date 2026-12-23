@@ -30,7 +30,6 @@ SECRETS = [
     "AWS_REGION",
     "OPENAI_API_KEY",
     "GEMINI_API_KEY",
-    "OPENROUTER_API_KEY",
 ]
 
 
